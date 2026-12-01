@@ -189,9 +189,9 @@ Acesse o [dashboard do projeto](https://dashboard-miept-iot.vercel.app) para vis
 ## Sistema Físico
 
 <!-- TROCAR: fotos da montagem física em docs/img/ -->
-![Visão geral da montagem](docs/img/sistema-fisico-1.jpg)
+![Visão geral da montagem](docs/img/sistema-fisico-1.png)
 
-![Detalhe da cancela e dos sensores](docs/img/sistema-fisico-2.jpg)
+![Detalhe da cancela e dos sensores](docs/img/sistema-fisico-2.png)
 
 ## Vídeo do Funcionamento do Sistema
 
