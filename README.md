@@ -2,7 +2,7 @@
 
 Disciplina: Internet das Coisas - Profª Salete Farias
 
-Aluno(a): **Jorge Lucas da Silva Gomes**
+Aluno: **Jorge Lucas da Silva Gomes**
 
 > Projeto derivado do trabalho original de [Franciele Alves](https://github.com/frnclz/IOT---SMIEPT), com melhorias de confiabilidade e segurança.
 
@@ -158,7 +158,7 @@ Após a inicialização:
 <!-- TROCAR: coloque a imagem do circuito em docs/img/circuito.png -->
 ![Circuito do projeto](docs/img/circuito.png)
 
-Acesse o [circuito no Wokwi](link_wokwi) para visualizar a simulação do projeto.
+Acesse o [circuito no Wokwi](https://wokwi.com/projects/482226552931002369) para visualizar a simulação do projeto.
 
 ## Dashboard
 
